@@ -21,6 +21,26 @@
     --font-vazir:Vazir , "sans-serif";    
 }
 
+
+@utility floatLabel {
+  @apply relative;
+  &:focus-within label,
+  input:not(:placeholder-shown) ~ label {
+    @apply transform translate-y-[-1.5rem] scale-75 ;
+    color: #3e7bfa;
+  }
+}
+
+input[type="radio"]:checked + label.radio {
+  border: 1px solid #3e7bfa !important;
+  color: #3e7bfa !important;
+  background-color: #d1def5 !important;
+}
+
+
+
+
+
 @theme{
         --color-main: #3e7bfa;
        --color-main-darker: #004fc4;
